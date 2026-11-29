@@ -1,1 +1,6 @@
-int version = 20; // rel
+#include <stdio.h>
+#include <unistd.h>
+
+void main()
+{
+}
